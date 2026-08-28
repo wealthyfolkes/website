@@ -389,8 +389,42 @@ footer { flex-wrap: wrap; gap: 1.5rem; }
 /* ── STORY PORTRAIT ── */
 .story-portrait {
   width: 148px; height: 148px; border-radius: 50%;
-  object-fit: cover; object-position: top center;
+  object-fit: cover; object-position: center center;
   border: 2px solid var(--gold);
   padding: 5px;
   margin-bottom: 2rem;
 }
+
+/* ── CONTACT FORM ── */
+.contact-form { display: flex; flex-direction: column; gap: 1.1rem; }
+.contact-form .form-field { display: flex; flex-direction: column; }
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%; background: transparent;
+  border: none; border-bottom: 1px solid rgba(255,255,255,0.25);
+  color: var(--white); font-family: 'Inter', sans-serif; font-size: 0.9rem;
+  padding: 0.6rem 0.1rem; outline: none;
+  transition: border-color 0.2s;
+}
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--slate); }
+.contact-form input:focus, .contact-form textarea:focus { border-color: var(--gold); }
+.contact-form textarea { resize: vertical; min-height: 90px; font-family: 'Inter', sans-serif; }
+.contact-form button.btn-primary {
+  border: none; cursor: pointer; margin-top: 0.4rem; align-self: flex-start;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── THANK YOU PAGE ── */
+.thanks-hero {
+  min-height: 70vh; background: var(--navy);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 9rem 2rem 4rem;
+}
+.thanks-hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 300; color: var(--white);
+  margin-bottom: 1.2rem;
+}
+.thanks-hero h1 em { font-style: italic; color: var(--gold); }
+.thanks-hero p { color: var(--slate); max-width: 480px; margin-bottom: 2.2rem; line-height: 1.7; }
